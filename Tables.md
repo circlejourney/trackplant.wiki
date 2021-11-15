@@ -2,7 +2,7 @@
 - Plant
 - Accounts (?)
 
-## Plant columns
+## Plant table columns
 - Name
 - Species
 - Water frequency
